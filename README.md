@@ -49,9 +49,6 @@ Before diving deep into cleaning and visualising the data, take some time as a g
 
 - What story would you like to tell with this data?
 - What question are you trying to answer?
-- What do you want the viewer's attention to be drawn to?
-- Stories have a start, a middle, and an end: how will you structure the story? It might help to review the seven types of stories outlined by [this Tableau page](https://help.tableau.com/current/pro/desktop/en-us/story_best_practices.htm) — storytelling principles are the same regardless of the technology you are using.
-- Have a look at [these examples of story structures](https://public.tableau.com/app/profile/ben.jones/viz/WorldPopulationDay/1_ChangeOverTime?:embed=y&amp;:display_count=yes)
 
 Having a research question in mind early will help focus your cleaning and visualisation work, though you may refine or adjust it as you learn more about the data.
 
@@ -79,11 +76,16 @@ Treat early visualisation as exploratory — don't spend too long refining or pe
 
 Have a look at [this site](https://ft-interactive.github.io/visual-vocabulary/) and discuss with your group which visuals will suit your data and your narrative.
 
-### 7) Plan Your Presentation
+### 7) Develop your story 
+- Read about [data storytelling](https://www.microsoft.com/en-us/power-platform/products/power-bi/topics/data-storytelling)
+- Consider the order of your visualisations, and how the narrative flows. Stories have a start, a middle, and an end: how will you structure the story? It might help to review the seven types of stories outlined by [this Tableau page](https://help.tableau.com/current/pro/desktop/en-us/story_best_practices.htm) — storytelling principles are the same regardless of the technology you are using.
+- Have a look at [these examples of story structures](https://public.tableau.com/app/profile/ben.jones/viz/WorldPopulationDay/1_ChangeOverTime?:embed=y&amp;:display_count=yes)
+
+### 8) Plan Your Presentation
 
 You will not be creating slides: your Jupyter notebook itself is your presentation tool. You'll present directly from it, so its structure and flow matter as much as the analysis inside it.
 
-### Add an introduction section
+### Ensure there is an introduction section
 
 At the very top of your notebook, add a markdown section that introduces your work:
 
