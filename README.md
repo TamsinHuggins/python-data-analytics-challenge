@@ -76,7 +76,29 @@ Use Python data visualisation tools to explore and communicate patterns in your 
 
 Treat early visualisation as exploratory — don't spend too long refining or perfecting any one chart before you've settled on your narrative (step 4). Once your story is clear, return to refine the visualisations that best support it.
 
-### 7) Refine your Jupyter notebook for viewing
+### 7) Plan Your Presentation
+
+You will not be creating slides: your Jupyter notebook itself is your presentation tool. You'll present directly from it, so its structure and flow matter as much as the analysis inside it.
+
+### Add an introduction section
+
+At the very top of your notebook, add a markdown section that introduces your work:
+
+- **Your research question** — what you set out to answer.
+- **Context** — what dataset(s) you used and why.
+- **Business relevance** — why should the audience care? Who would find this useful (e.g. product, risk, marketing, leadership), and what decision or problem does it relate to?
+
+### Structure the walkthrough
+
+- Order cells so they build toward your conclusion, not the order you happened to write them in.
+- Use markdown cells to signpost what's coming and why it matters, not just what the code does.
+- End with a short conclusion that revisits the business relevance from your introduction.
+
+### Prepare to present live
+
+- Agree who presents which section and rehearse the handoffs.
+- Trim or skip over mechanical steps (e.g. long cleaning code) to keep focus on the story.
+- Time yourselves to stay within your slot.
 
 - Use Jupyter markdown cells to add context for your code and visualisations.
 - Edit the order of cells so that the story flows.
@@ -98,6 +120,3 @@ Turn the static analysis into something a stakeholder could actually use — e.g
 
 Pull in an additional live or public data source to add context — e.g. joining exchange rate data, interest rate data, or inflation figures from a public API (such as the Bank of England or ONS) onto your primary dataset, and exploring how that external factor relates to trends in your data. This introduces working with APIs and real-world data integration, a common task in analytics roles.
 
-**4) Automate report generation**
-
-Have the notebook (or an accompanying script) automatically generate a polished summary — e.g. exporting key charts and findings to a PDF or HTML report using a library such as `nbconvert`, `Jinja2`, or `plotly`'s export functions, so the output could in theory be handed to a non-technical stakeholder without them opening the notebook itself.
