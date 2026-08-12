@@ -1,6 +1,6 @@
 
 
-# Python Data Challenge Overview
+# Python Data Analytics Challenge Overview
 
 For this challenge you will work in groups of 2 or 3 to create an annotated Jupyter Notebook with data analysis and visualisations of a dataset.
 
@@ -51,6 +51,7 @@ Before diving deep into cleaning and visualising the data, take some time as a g
 - What question are you trying to answer?
 - What do you want the viewer's attention to be drawn to?
 - Stories have a start, a middle, and an end: how will you structure the story? It might help to review the seven types of stories outlined by [this Tableau page](https://help.tableau.com/current/pro/desktop/en-us/story_best_practices.htm) — storytelling principles are the same regardless of the technology you are using.
+- Have a look at [these examples of story structures](https://public.tableau.com/app/profile/ben.jones/viz/WorldPopulationDay/1_ChangeOverTime?:embed=y&amp;:display_count=yes)
 
 Having a research question in mind early will help focus your cleaning and visualisation work, though you may refine or adjust it as you learn more about the data.
 
