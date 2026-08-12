@@ -114,7 +114,7 @@ Go beyond descriptive visualisation into inferential statistics or a simple mode
 
 **2) Build an interactive dashboard or app**
 
-Turn the static analysis into something a stakeholder could actually use — e.g. a lightweight interactive dashboard using `Plotly Dash`, `Streamlit`, or `ipywidgets` inside the notebook, allowing a user to filter by date range, region, or product category and see the visuals update live. This introduces a product-facing dimension that pure analysis doesn't cover.
+Turn the static analysis into something a stakeholder could actually use — e.g. a lightweight interactive dashboard using `Plotly Dash`, `Streamlit`, or `ipywidgets` inside the notebook, allowing a user to filter by date range, region, or product category and see the visuals update live. 
 
 **3) Enrich the dataset with an external data source or API**
 
