@@ -88,7 +88,7 @@ If you have more Python experience and want to push further, consider attempting
 
 **1) Add statistical rigour or predictive modelling**
 
-Go beyond descriptive visualisation into inferential statistics or a simple model — for example, testing whether a difference between two customer segments is statistically significant (t-test, chi-squared), calculating correlation with confidence intervals, or fitting a basic regression/classification model (e.g. predicting customer churn, credit risk, or transaction value) using `scikit-learn`, and evaluating it properly (train/test split, appropriate metrics).
+Go beyond descriptive visualisation into inferential statistics or a simple model — for example, fitting a basic regression/classification model (e.g. predicting customer churn, credit risk, or transaction value) using `scikit-learn`, and evaluating it properly (train/test split, appropriate metrics).
 
 **2) Build an interactive dashboard or app**
 
