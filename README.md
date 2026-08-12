@@ -6,6 +6,8 @@ In groups of 2–3, you'll source a dataset, explore and clean it, and develop a
 
 This challenge is a chance to practise both Python skills (exploring, cleaning, merging, and visualising data) and presentation/data storytelling skills (framing a research question, structuring a beginning-middle-end narrative, and tying your findings to real business relevance).
 
+Presentations should be around 15 minutes.
+
 ## Challenge Instructions
 
 ### 1) Source your data
