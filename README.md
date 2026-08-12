@@ -77,6 +77,8 @@ Use Python data visualisation tools to explore and communicate patterns in your 
 
 Treat early visualisation as exploratory — don't spend too long refining or perfecting any one chart before you've settled on your narrative (step 4). Once your story is clear, return to refine the visualisations that best support it.
 
+Have a look at [this site](https://ft-interactive.github.io/visual-vocabulary/) and discuss with your group which visuals will suit your data and your narrative.
+
 ### 7) Plan Your Presentation
 
 You will not be creating slides: your Jupyter notebook itself is your presentation tool. You'll present directly from it, so its structure and flow matter as much as the analysis inside it.
