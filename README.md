@@ -2,7 +2,9 @@
 
 # Python Data Analytics Challenge Overview
 
-For this challenge you will work in groups of 2 or 3 to create an annotated Jupyter Notebook with data analysis and visualisations of a dataset.
+In groups of 2–3, you'll source a dataset, explore and clean it, and develop an annotated Jupyter Notebook that analyses it and tells a clear story through data. Your notebook is your presentation; narrative flow and clear signposting (through use of markdown cells) matter as much as the code.
+
+This challenge is a chance to practise both Python skills (exploring, cleaning, merging, and visualising data) and presentation/data storytelling skills (framing a research question, structuring a beginning-middle-end narrative, and tying your findings to real business relevance).
 
 ## Challenge Instructions
 
